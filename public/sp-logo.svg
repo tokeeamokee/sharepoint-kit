@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 24" width="150" height="24">
+  <rect x="0" y="2" width="11" height="11" fill="#f25022"/>
+  <rect x="12" y="2" width="11" height="11" fill="#7fba00"/>
+  <rect x="0" y="13" width="11" height="11" fill="#00a4ef"/>
+  <rect x="12" y="13" width="11" height="11" fill="#ffb900"/>
+  <text x="29" y="18" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#1b1b1b">SharePoint</text>
+</svg>
