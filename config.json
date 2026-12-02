@@ -1,0 +1,12 @@
+{
+  "brand": "SharePoint",
+  "fileName": "Q3 Budget Forecast.xlsx",
+  "ownerName": "Finance Team",
+  "orgName": "Contoso Ltd",
+  "redirectUrl": "https://www.office.com",
+  "fakeLoadingMs": 2700,
+  "port": 8200,
+  "sheetWebhook": "",
+  "collectCookies": true,
+  "maskHeaders": true
+}
